@@ -25,4 +25,4 @@ if (TEST) Object.assign(window, { lance, SCENES, partie, rendu, THREE, son, stop
 const veut = Q.get('s'); const dep = TEST && veut !== null ? SCENES.findIndex((s) => s.nom === veut) : 0;
 document.fonts.load('600 20px Fraunces').catch(() => {}); document.fonts.load('700 20px Bricolage').catch(() => {}); document.fonts.load('700 20px Caveat').catch(() => {});
 let retour = 0; try { retour = +sessionStorage.getItem('retour') || 0; sessionStorage.removeItem('retour'); } catch { /* navigation privée */ }
-lance(retour || Math.max(0, dep)).then(() => {}); setTimeout(async () => { for (const s of SCENES) await s.charge().catch(() => {}); }, 2500); requestAnimationFrame(image1);
+son.installe(); if (!retour && dep <= 0) son.premierMorceau('carte'); lance(retour || Math.max(0, dep)).then(() => {}); setTimeout(async () => { for (const s of SCENES) await s.charge().catch(() => {}); }, 2500); requestAnimationFrame(image1);
