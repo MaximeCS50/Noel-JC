@@ -1,0 +1,22 @@
+{
+  "name": "noel-jc",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.3.2",
+    "@fontsource-variable/fraunces": "^5.3.2",
+    "@fontsource/caveat": "^5.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1",
+    "qrcode": "^1.5.4",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.5"
+  }
+}
