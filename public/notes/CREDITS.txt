@@ -1,3 +1,4 @@
 Instruments : banque « Musyng Kite » (licence Creative Commons BY-SA 3.0), notes issues de gleitz/midi-js-soundfonts, raccourcies et mises au même niveau.
 Percussions : « VCSL » de Versilian Studios (domaine public, CC0).
 Musiques : composées pour ce jeu.
+Voix : fabriquées pour ce jeu avec Qwen3-TTS (licence Apache 2.0). Aucune vraie personne imitée.
