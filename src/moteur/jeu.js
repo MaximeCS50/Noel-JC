@@ -1,10 +1,10 @@
 // Une scène = une fonction qui reçoit J : le décor, la caméra, le temps, le doigt, les textes et le son.
 import { THREE, V, F, mix, borne, hasard, rond } from './outils3d.js';
-import { DEFAUT } from './rendu.js'; import { figurine, ambianceFig } from './figurine.js'; import * as ui from './ui.js'; import { doigt, surDoigt, zone } from './doigt.js'; import * as son from '../audio/son.js';
+import * as rendu from './rendu.js'; import { DEFAUT } from './rendu.js'; import { figurine, ambianceFig } from './figurine.js'; import * as ui from './ui.js'; import { doigt, surDoigt, zone } from './doigt.js'; import * as son from '../audio/son.js';
 const jamais = new Promise(() => {}), tp = V(0, 0, 0);
 export function creeJ(params = {}) {
   const S = new THREE.Scene(), K = new THREE.PerspectiveCamera(42, 0.5, 0.3, 160), taches = new Set(), figs = [], boucles = [], cam = { pos: V(0, 3, 10), vise: V(0, 1.5, 0), fov: 42, roulis: 0, vie: 1, secousse: 0, net: null };
-  const J = { S, K, cam, g: { ...DEFAUT }, t: 0, dt: 0.016, h: hasard(params.graine || 5), p: params, figs, doigt, F, vivante: true, geste: null, delaiAide: 3.2, sol: () => 0, son, joue: (...a) => { if (J.vivante) son.joue(...a); }, zone };
+  const J = { R: rendu.R, S, K, cam, g: { ...DEFAUT }, t: 0, dt: 0.016, h: hasard(params.graine || 5), p: params, figs, doigt, F, vivante: true, geste: null, delaiAide: 3.2, sol: () => 0, son, joue: (...a) => { if (J.vivante) son.joue(...a); }, zone };
   const vit = (x) => (J.vivante ? x : jamais);
   J.chaque = (f) => { taches.add(f); return () => taches.delete(f); };
   J.quand = (f) => new Promise((o) => { const x = J.chaque(() => { const r = f(); if (r) { x(); o(r); } }); });
