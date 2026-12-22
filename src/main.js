@@ -2,7 +2,8 @@
 import './style.css'; import { creeJ } from './moteur/jeu.js'; import * as rendu from './moteur/rendu.js'; import { THREE, image, oublie } from './moteur/outils3d.js'; import { videDonnees } from './moteur/figurine.js'; import * as ui from './moteur/ui.js'; import { videDoigt } from './moteur/doigt.js'; import { partie, garde } from './moteur/sauvegarde.js'; import * as son from './audio/son.js'; import { SCENES } from './scenes/liste.js';
 const Q = new URLSearchParams(location.search), TEST = Q.has('test'), VITE = TEST ? +(Q.get('vite') || 1) : 1, toile = document.getElementById('scene'); let J = null, cours = 0, avant = 0, enCours = 0; toile.replaceWith(rendu.R.domElement);
 const cale = () => { const z = document.getElementById('jeu'); rendu.taille(z.clientWidth, z.clientHeight); }; new ResizeObserver(cale).observe(document.getElementById('jeu')); cale();
-const attrape = async (f, n = 6) => { for (let i = 0; ; i++) try { return await f(); } catch (e) { if (i >= n) throw e; ui.voile.attente(true); await new Promise((o) => setTimeout(o, 500 * (i + 1))); } };
+// réseau coupé : on réessaie sans fin, et si le navigateur garde l'échec d'un module en mémoire, on recharge la page à la même scène
+const attrape = async (f) => { for (let i = 0; ; i++) try { return await f(); } catch (e) { console.warn('réseau', e?.message); ui.voile.attente(true); await new Promise((o) => setTimeout(o, Math.min(3000, 500 * (i + 1)))); if (i > 0 && /module|import/i.test(e?.message) && await fetch(location.pathname, { cache: 'no-store' }).then((r) => r.ok, () => false)) { try { sessionStorage.setItem('retour', enCours); } catch { /* tant pis */ } location.reload(); await new Promise(() => {}); } } };
 const charge = async (s) => { const m = await s.charge(); const L = m.images || []; son.chargeVoix(m.voix || []); return { m, L: typeof L === 'function' ? L(s.p || {}) : L }; };
 const prend = (L) => Promise.all(L.map((n) => image(n, !/^[po]\d+r$/.test(n)))); let suivante = null;
 export async function lance(i, o = {}) {
@@ -23,4 +24,5 @@ const bs = document.getElementById('son'); bs.innerHTML = '<svg viewBox="0 0 24 
 if (TEST) Object.assign(window, { lance, SCENES, partie, rendu, THREE, son, stop: (v) => { arret = v; } });
 const veut = Q.get('s'); const dep = TEST && veut !== null ? SCENES.findIndex((s) => s.nom === veut) : 0;
 document.fonts.load('600 20px Fraunces').catch(() => {}); document.fonts.load('700 20px Bricolage').catch(() => {}); document.fonts.load('700 20px Caveat').catch(() => {});
-lance(dep < 0 ? 0 : dep); requestAnimationFrame(image1);
+let retour = 0; try { retour = +sessionStorage.getItem('retour') || 0; sessionStorage.removeItem('retour'); } catch { /* navigation privée */ }
+lance(retour || Math.max(0, dep)).then(() => {}); setTimeout(async () => { for (const s of SCENES) await s.charge().catch(() => {}); }, 2500); requestAnimationFrame(image1);

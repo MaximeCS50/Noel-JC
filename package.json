@@ -5,7 +5,11 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host",
-    "build": "vite build"
+    "build": "vite build",
+    "verifier": "node outils/verifier-photos.mjs",
+    "publier": "node outils/publier.mjs",
+    "textes": "node outils/comparer-textes.mjs",
+    "carte": "node outils/qr.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.3.2",
