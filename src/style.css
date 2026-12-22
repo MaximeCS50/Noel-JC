@@ -32,6 +32,7 @@ html, body { position: fixed; inset: 0; width: 100%; overscroll-behavior: none; 
 /* titre posé sur la scène */
 .titre { left: 0; right: 0; top: calc(8.5cqh + var(--hh)); text-align: center; color: #fffaf0; font-family: Fraunces, serif; font-variation-settings: 'SOFT' 100; text-shadow: 0 2px 3px rgba(40, 14, 6, .5), 0 6px 34px rgba(40, 14, 6, .6); transition: opacity .7s, transform .7s; padding: 0 5cqw; }
 .titre b { font-size: clamp(38px, 14.5cqw, 76px); } .titre small { color: #fff1cf; font-size: clamp(17px, 5.4cqw, 25px); }
+.titre.dedans { top: calc(25cqh + var(--hh)); }
 .titre.part { opacity: 0; transform: translateY(-14px); }
 /* consigne */
 .consigne { left: 50%; bottom: calc(3.4cqh + var(--hb)); transform: translateX(-50%) rotate(-.6deg); width: max-content; max-width: 88cqw; padding: .62em 1.05em .66em; background: linear-gradient(#fffaf0, var(--papier)); border-radius: 15px 18px 14px 19px; font-weight: 650; font-size: clamp(16px, 4.7cqw, 21px); line-height: 1.22; text-align: center; text-wrap: balance; box-shadow: 0 1px 0 #fff inset, 0 -3px 0 rgba(170, 110, 50, .22) inset, 0 9px 26px rgba(28, 8, 4, .42); animation: saute .5s cubic-bezier(.3, 1.6, .5, 1) both; }
