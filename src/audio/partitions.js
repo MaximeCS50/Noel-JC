@@ -33,11 +33,13 @@ export const STYLES = {
     forme: [['A', [['vibra', 0, 0.85]]], ['A', [['clarinette', 0, 0.7]], { plus: 'contre' }], ['B', [['accordeon', 0, 0.62], ['vibra', 0, 0.4]], { plus: 'contre' }], ['A', [['clarinette', 0, 0.6], ['vibra', 1, 0.35]]]],
     basse: ['contrebasse', 'R..R..Q.', 0.85], arpege: [['marimba', '02132413', 0.42, 50], ['nylon', '..0...2.', 0.3, 62]], contre: [['violoncelle', 0.35, 57]], tamb: [['v', 'x.xXx.xX', 0.6], ['r', '...x..x.', 0.4], ['k', 'X...x...', 0.4]], vol: 0.9 },
   rencontre: { bpm: 116, m: 3, u: 1, tr: 2, p: JC, forme: [['A', [['accordeon', 0, 0.75]]], ['B', [['accordeon', 0, 0.75], ['violonT', 0, 0.4]]], ['C', [['violon', 0, 0.7]], { plus: 'contre' }], ['A', [['clarinette', 0, 0.65]], { plus: 'contre' }], ['B', [['accordeon', 0, 0.7], ['violonT', 1, 0.35]], { plus: 'contre' }]], basse: ['contrebasse', 'R.....', 0.85], accords: [['nylon', '..A.a.', 0.5, 62, 0.6]], nappe: [['cordes', 0.22, 62]], contre: [['violoncelle', 0.42, 56]], tamb: [['b', '..x.x.', 0.35], ['y', '............x...........', 0.25]] },
-  berceuse: { bpm: 88, m: 3, u: 1, p: DODO, forme: [['A', [['celesta', 1, 0.85]]], ['A', [['flute', 0, 0.55], ['celesta', 1, 0.4]]], ['B', [['celesta', 1, 0.7], ['violoncelle', -1, 0.4]]], ['A', [['boite', 1, 0.75], ['flute', 0, 0.3]]]], arpege: [['harpe', '0.2.4.', 0.5, 53]], nappe: [['cordes', 0.28, 62]], vol: 1.1 },
-  malice: { bpm: 134, m: 4, u: 0.5, p: {
-    A: { ac: 'Am E7 Am E7 Dm Am B7 E7', me: '| a4 r c5 r e5*2 d#5 e5 | g#4 r b4 r e5*4 | a4 r c5 r e5*2 f5 e5 | d5 c5 b4 a4 g#4*2 r*2 | f5 r d5 r a4*2 d5*2 | e5 r c5 r a4*2 c5*2 | b4 r d#5 r f#5*2 a5*2 | g#5*2 e5*2 r*4 |' },
-    B: { ac: 'C G7 C G7 F C B7 E7', me: '| c5*2 e5 g5 e5*2 r*2 | f5*2 d5 b4 g4*2 r*2 | c5*2 e5 g5 c6*2 r*2 | b5*2 a5 g5 f5*2 r*2 | a5 r f5 r c5*2 f5*2 | g5 r e5 r c5*2 e5*2 | d#5*2 f#5 a5 b5*2 a5*2 | g#5*4 e5*4 |' } },
-    forme: [['A', [['basson', -1, 0.95]]], ['A', [['clarinette', 0, 0.62], ['pizz', 0, 0.5]]], ['B', [['xylo', 0, 0.55], ['pizz', 0, 0.6]]], ['A', [['basson', -1, 0.75], ['celesta', 1, 0.4]]]], basse: ['contrebasse', 'R...Q...', 0.8], accords: [['pizz', '..A...A.', 0.42, 60, 0.3]], tamb: [['w', 'x...x.x.', 0.4], ['y', '......x.', 0.18], ['v', '..x...x.', 0.4]] },
+  berceuse: { bpm: 88, m: 3, u: 1, p: DODO, forme: [['A', [['boite', 1, 0.8]]], ['A', [['flute', 0, 0.5], ['boite', 1, 0.4]]], ['B', [['piano', 0, 0.6], ['violoncelle', -1, 0.4]]], ['A', [['boite', 1, 0.75], ['flute', 0, 0.3]]]], arpege: [['harpe', '0.2.4.', 0.5, 53]], nappe: [['cordes', 0.28, 62]], vol: 1.1 },
+  // la naissance : une boîte à musique, comme un mobile au-dessus du berceau, puis le piano, la flûte et les cordes
+  naissance: { bpm: 96, m: 3, u: 1, p: {
+    A: { ac: 'F C/E Dm Am7 Bb F/A Gm7 C7', me: '| c5*2 f5 | e5*2 c5 | d5*2 a4 | c5*3 | d5*2 bb4 | c5*2 a4 | bb4 c5 d5 | c5*3 |' },
+    D: { ac: 'F C/E Dm Am7 Bb F/C C7 F', me: '| c5*2 f5 | e5*2 c5 | d5*2 a4 | c5*3 | d5 e5 f5 | a5*2 f5 | g5 f5 e5 | f5*3 |' },
+    B: { ac: 'BbM7 C7 Am7 Dm7 Gm7 C7 F F', me: '| d5 f5 a5 | g5*2 e5 | c5 e5 g5 | f5*3 | bb4 d5 f5 | e5*2 d5 | c5*3 | r*3 |' } },
+    forme: [['A', [['boite', 1, 0.8]]], ['D', [['boite', 1, 0.75], ['piano', 0, 0.35]]], ['B', [['flute', 0, 0.5], ['boite', 1, 0.3]]], ['D', [['piano', 0, 0.6], ['boite', 1, 0.45]]], ['B', [['violoncelle', -1, 0.5], ['boite', 1, 0.45]]], ['D', [['flute', 0, 0.45], ['boite', 1, 0.6]]]], arpege: [['harpe', '0.2.4.', 0.42, 53]], nappe: [['cordes', 0.28, 60], ['choeur', 0.14, 65]], basse: ['contrebasse', 'R.....', 0.4], vol: 1.1 },
   cabine: { bpm: 108, m: 4, u: 0.5, p: {
     A: { ac: 'Gm7 C9 Gm7 C9 EbM7 F Gm7 D7', me: '| d5 r bb4 c5 r d5 f5 d5 | c5*2 bb4 g4 r*4 | d5 r bb4 c5 r d5 g5 f5 | e5*2 c5 d5 r*4 | g5*3 f5 eb5*2 d5*2 | c5*3 d5 f5*4 | d5 r bb4 c5 r bb4 g4 f4 | f#4*2 a4*2 c5*2 d5*2 |' },
     B: { ac: 'Cm7 F7 BbM7 EbM7 Cm6 D7 Gm7 Gm7', me: '| eb5*3 d5 c5*4 | f5*3 eb5 c5*4 | d5*3 c5 bb4*2 f5*2 | g5*6 r*2 | g5*3 f5 eb5*2 c5*2 | a4*2 c5*2 d5*2 f#5*2 | g5*6 r*2 | r*8 |' } },
@@ -83,4 +85,4 @@ export const STYLES = {
   minuit: { bpm: 68, m: 3, u: 1, tr: -2, p: JC, forme: [['A', [['piano', 0, 0.8]]], ['B', [['piano', 0, 0.8], ['violoncelle', -1, 0.35]]], ['C', [['violonT', 0, 0.4]]], ['B', [['celesta', 1, 0.5], ['piano', 0, 0.5]]]], arpege: [['piano', '0.2.3.', 0.32, 48]], nappe: [['cordes', 0.24, 60], ['choeur', 0.12, 64]], vol: 1.05 },
 };
 // l'ordre du jeu : sert à charger les instruments du morceau suivant pendant qu'on joue
-export const SUITE = ['carte', 'auvergne', 'route', 'metro', 'rencontre', 'berceuse', 'malice', 'cabine', 'bistrot', 'fanfare', 'fuite', 'manouche', 'seine', 'paris', 'rocky', 'parc', 'sieste', 'neige', 'salon', 'triomphe', 'minuit'];
+export const SUITE = ['carte', 'auvergne', 'route', 'metro', 'rencontre', 'berceuse', 'naissance', 'cabine', 'bistrot', 'fanfare', 'fuite', 'manouche', 'seine', 'paris', 'rocky', 'parc', 'sieste', 'neige', 'salon', 'triomphe', 'minuit'];
