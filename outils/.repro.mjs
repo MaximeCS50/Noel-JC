@@ -1,0 +1,7 @@
+import { chromium } from 'playwright'; const U = process.argv[2], b = await chromium.launch({ args: ['--use-angle=metal', '--mute-audio', '--autoplay-policy=no-user-gesture-required'] });
+const page = async (s) => { const p = await b.newPage({ viewport: { width: 390, height: 844 }, hasTouch: true }); p.on('pageerror', (e) => console.log('ERREUR', e.message)); await p.goto(`${U}?test&q=2&s=${s}`); await p.waitForFunction(() => document.title === 'pret', null, { timeout: 60000 }); return p; };
+await Promise.all([
+  // lettre : un toucher au bout de 3 s, combien de temps avant le bouton ?
+  ...[2500, 5000, 8000].map(async (ms) => { const p = await page('carte'); await p.waitForTimeout(ms); const t = Date.now(); await p.mouse.click(190, 400); const vu = await p.locator('button.bouton').first().waitFor({ timeout: 20000 }).then(() => Date.now() - t, () => 'jamais'); console.log(`lettre touchée à ${ms} ms → bouton après ${vu} ms`); }),
+  // mobylette : sauts trop tôt, à différents moments
+  ...[250, 420, 700].map(async (pas) => { const p = await page('route'); const t = Date.now(); let n = 0; while (Date.now() - t < 22000) { await p.mouse.click(190, 500); n++; await p.waitForTimeout(pas); if (await p.evaluate(() => J.nom !== 'route')) break; } const r = await p.evaluate(() => ({ s: J.nom, pil: J.cam.vise.x })); console.log(`mobylette, toucher tous les ${pas} ms : ${JSON.stringify(r)} après ${Math.round((Date.now() - t) / 1000)} s`); }) ]); await b.close();
