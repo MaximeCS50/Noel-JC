@@ -266,5 +266,13 @@
  "public/img/d-republique.webp": {
   "sha256": "c0f0f6615307b9d3c7ab6b1588d7184363668042db471d01e3f0c8acded15e23",
   "source": "38983bca61d2ed2f9ec489ca11b13a1f84cbd270de58b49cc4161f488d4bf7e2"
+ },
+ "public/img/d-ete.webp": {
+  "sha256": "cba62c96ef4d6e85f68ed77429e820e786a6dcb14e8efd6dd25935abb104ac27",
+  "source": "d644ea43e38dde4df80cc77c877b65415ab50b25c43a224ac80c59079e2cb54a"
+ },
+ "public/img/d-parc.webp": {
+  "sha256": "d3fa21452d0aebfb0cbd88acc3458908157eb0b02946d2198a2dee1c220ffd6b",
+  "source": "18ff6eee91b7052479267423e365e7614e7b5913583edb56d1c45484e05106b3"
  }
 }

@@ -1,0 +1,5 @@
+// Inscrit une création (décor peint sur le Mac, à partir d'une description en mots) : node outils/creations.mjs nom.png chemin/vers/la/peinture.png
+// La fiche « peinture.png.json » écrite par l'atelier doit être à côté. Sans argument : retire les inscriptions qui n'ont plus d'original.
+import { createHash } from 'crypto'; import fs from 'fs'; const R = new URL('..', import.meta.url).pathname, D = R + '../suivi/creations/', f = R + 'outils/creations.json', L = JSON.parse(fs.readFileSync(f)), [,, nom, src] = process.argv; fs.mkdirSync(D, { recursive: true });
+if (nom) { const h = createHash('sha256').update(fs.readFileSync(src)).digest('hex'), fi = JSON.parse(fs.readFileSync(src + '.json')); if (fi.sha256 !== h || fi.image_de_depart || !fi.description) throw new Error('fiche invalide'); fs.copyFileSync(src, D + nom); fs.copyFileSync(src + '.json', D + nom + '.json'); L[nom] = h; } else for (const n of Object.keys(L)) if (!fs.existsSync(D + n)) delete L[n];
+fs.writeFileSync(f, JSON.stringify(L, null, 1)); console.log(Object.keys(L).join(', '));
