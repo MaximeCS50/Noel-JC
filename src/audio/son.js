@@ -43,7 +43,7 @@ export const baisse = (k = 0.4) => niveau(k), remonte = () => niveau(1, 0.35);
 const attente = new Map(); export function chargeVoix(noms) { for (const n of noms) if (!attente.has(n)) attente.set(n, fetch(`${base}voix/${n}.mp3`).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(n)))).catch(() => { attente.delete(n); return null; })); }
 async function tampon(n) { if (tampons.has(n)) return tampons.get(n); chargeVoix([n]); const b = await attente.get(n); if (!b || !c) return null; const d = await new Promise((o) => c.decodeAudioData(b.slice(0), o, () => o(null))); tampons.set(n, d); return d; }
 export const decode = (noms) => Promise.all(noms.map(tampon)); let parlent = 0;
-export function voixA(n, t, v = 1, S) { const b = tampons.get(n); if (!b || !c) return 0; const s = c.createBufferSource(), g = G(v, S || vox); s.buffer = b; s.connect(g); s.start(Math.max(c.currentTime, t)); return b.duration; }
+export function voixA(n, t, v = 1, S, vite = 1) { const b = tampons.get(n); if (!b || !c) return 0; const s = c.createBufferSource(), g = G(v, S || vox); s.buffer = b; s.playbackRate.value = vite; s.connect(g); s.start(Math.max(c.currentTime, t)); return b.duration; }
 export async function voix(n, v = 1) { if (!c) return 0; const b = await Promise.race([tampon(n), new Promise((o) => setTimeout(() => o(null), 700))]); if (!b || c.state !== 'running') return 0; const s = c.createBufferSource(); s.buffer = b; s.connect(G(v, vox)); s.start(); parlent++; niveau(0.42); s.onended = () => { if (--parlent <= 0) { parlent = 0; niveau(1, 0.4); } }; return b.duration; }
 // ---- bruitages
 const N = () => c.currentTime; const acc = (L, ins, d, e, v = 0.5) => L.forEach((n, i) => INS[ins](midi(n), N() + i * e, d, v, bru));
