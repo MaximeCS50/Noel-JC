@@ -35,14 +35,6 @@
   "sha256": "01ae12c0650742f0e3a59ed7538366245faf264cbc318444661513eef4ef9f19",
   "source": "584136a0330460494cf2f3f1b46959c2c6a2ea4f8664391a15c9ffcd577bac66"
  },
- "public/img/d-hameau.webp": {
-  "sha256": "bbafb9d96e115ebb09c54178f200307f73c01b648ac79e393ca6b60b62663314",
-  "source": "635aa079b759ac8201bdf64f519178c14c436c89ebbe11ddf65307e6ff91c684"
- },
- "public/img/d-montsouris.webp": {
-  "sha256": "3b1b338532bae0d06252b88cba9f31fe3923d799f82976ab760a701c5729d364",
-  "source": "7be7b194323ecf8360f7c80987b5e0e2b145caf1e064e54ab99bd23472797e67"
- },
  "public/img/d-carreaux.webp": {
   "sha256": "516e9d6c79121455e1c66586d4e1ce8d19bd89dbc511f0936d69888cd2c80406",
   "source": "dedaea16df8cf4931b13b30e419abfffef6fbbdd1fcaff71a8f2f3bbc2b1c27e"
@@ -87,13 +79,9 @@
   "sha256": "f4c5cac2493bb24e2a138fa580c8355acd975640737ce2b3eef6e7f0102aeafc",
   "source": "4eb27e86cba5637f9d423045ccc0cdae74319ff6f8bca59fb60f3eab02c80b34"
  },
- "public/img/d-chalet.webp": {
-  "sha256": "78a4b0be48b91b982e1983a56b86ad6d4867ffeed053d426619b9032afa3d463",
-  "source": "dba9a1b3daa297a8772a91a94afc08adcaeb27cc29dc133d17b45be3a2c0479a"
- },
  "public/img/d-hiver.webp": {
-  "sha256": "7cc60ce7673fbb4cac6f6c438004203282926e74a905fd268be0a674da12f09f",
-  "source": "f941467bc1985b0bc8e7941e82d7410ba75d4c79f1d90101c07157ecc938416e"
+  "sha256": "60756fded04e189f0a884490088d2d3796850e3e803aa64a9c3896475c32bb01",
+  "source": "0f077471e559d2b21c8d20215d66eb79d7595e2c47daca96a7c151565c34b3dc"
  },
  "public/img/p3.webp": {
   "sha256": "f9c9ada3e4a042747298167d7234962272f54ffb4b48d80db6d38578bb261d4d",
@@ -126,10 +114,6 @@
  "public/img/d-herbe.webp": {
   "sha256": "afdc42fefd725c959b412aa2d10fb7a615f9da62d3637cb5e3857266c05b0ab8",
   "source": "7be7b194323ecf8360f7c80987b5e0e2b145caf1e064e54ab99bd23472797e67"
- },
- "public/img/d-interieur.webp": {
-  "sha256": "05faaa3f5df86aa7bebd26acd3ceb9c2d837fe1f61fa56fafea6f1377f0661bc",
-  "source": "f7c011909e064a8bdc051aa857aaed9cf9e9b5d6425cae0ba25d74a0f447f80f"
  },
  "public/img/d-trajet.webp": {
   "sha256": "9fe3cb106c34cb6b01f43d7d12befc28af783d5e853a9eaf089912da37b80f55",
@@ -228,8 +212,8 @@
   "source": "b07f53227337fd01fa0169b446c963e0cf61f4980830034bd217bf7c13352eea"
  },
  "public/img/p12.webp": {
-  "sha256": "de8d86fee65bc41d2570d6ed6466676959a725244dd973d7f48f688f13865056",
-  "source": "472e8ebb5d85638fed4a74fd20406c236a4c75225cb55e007b5be63074b2c91c"
+  "sha256": "a675bc79b174582f6559f17b80442d384c4661006405ac2527764ff51e54ff98",
+  "source": "7a84c886daf4eb5e1211ce5107e5b8519bf53d252e59c80abce5d09d18766506"
  },
  "public/img/p18.webp": {
   "sha256": "1a96b5f2fb4ced0a9e14e8b1297486a5871878179e34db73dac74b6199c5d0ad",
@@ -268,11 +252,15 @@
   "source": "38983bca61d2ed2f9ec489ca11b13a1f84cbd270de58b49cc4161f488d4bf7e2"
  },
  "public/img/d-ete.webp": {
-  "sha256": "cba62c96ef4d6e85f68ed77429e820e786a6dcb14e8efd6dd25935abb104ac27",
-  "source": "d644ea43e38dde4df80cc77c877b65415ab50b25c43a224ac80c59079e2cb54a"
+  "sha256": "b543a36bb81a85e0ff8a0441c59af363d34ce150ac4d40c6b97167606cae4403",
+  "source": "017d9d25b2e69dc38985c86fb48f2e6dfdbc89c9eb17af0d66a73910fbf9a12d"
  },
  "public/img/d-parc.webp": {
-  "sha256": "d3fa21452d0aebfb0cbd88acc3458908157eb0b02946d2198a2dee1c220ffd6b",
-  "source": "18ff6eee91b7052479267423e365e7614e7b5913583edb56d1c45484e05106b3"
+  "sha256": "e11686f1e26d174a318ae61408ce2dc3e92a9860d64236555fa5a9e72aa0e6e5",
+  "source": "c59c2907b55e99f105de20150893e7f349341d1dc9c32fbddb7a68e435d16ac5"
+ },
+ "public/img/d-piece.webp": {
+  "sha256": "e2ac29da8fe9f60ce25c3ce03d4ada37415760903d2dc16a09623943d1ba6b95",
+  "source": "84b3f65a0894cc6eadc9d0692b89c9b23467d3a54a772506de44509fbd50ba6e"
  }
 }
