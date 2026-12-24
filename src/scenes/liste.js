@@ -18,6 +18,7 @@ export const SCENES = [
   { nom: 'seine', charge: () => import('./seine.js') },
   { nom: 'metro4', charge: () => import('./metro.js'), p: { conduit: 1, qui: ['jc', 'nen', 'max'], de: T.metro.stmichel, a: T.metro.orleans, titre: T.metro.dirParis, nuit: 1, longueur: 42, tiens2: 1, annonce: 'ann_orleans', sortie: T.metro.paris } },
   { nom: 'rue', charge: () => import('./rue.js') },
+  { nom: 'retour', charge: () => import('./retour.js') },
   { nom: 'appart', charge: () => import('./appart.js') },
   { nom: 'balade', charge: () => import('./balade.js') },
   { nom: 'parc', charge: () => import('./parc.js') },
