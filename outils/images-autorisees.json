@@ -216,7 +216,7 @@
   "source": "967d14de044ad765c26466f393f4faf8d4cdc1eaee0dce3b99ab572061db2c4d"
  },
  "public/img/p6.webp": {
-  "sha256": "547316e2b305453968f35715a4aa30bda75e59493cb0eb4587a500aeb1721642",
+  "sha256": "7fef029787f9641f0cd73df6d73f66890679f886c3c669215bc517224cae4cc4",
   "source": "ebb0f55b7f1ddbfa31bdc06d4327ae8a091cc4d209984ec67bd2cb357a434c8e"
  },
  "public/img/d-sejour.webp": {
@@ -266,5 +266,37 @@
  "public/img/o20.webp": {
   "sha256": "f53427be2268b1116954e186178edccac78fcbdc1b0d0f1c5a38713f13fd4354",
   "source": "7da8515fe8db596089485c67e1489699b74b38054fc071902e993911577195c4"
+ },
+ "public/img/o22.webp": {
+  "sha256": "a8b173f0e9aca3c87215e622abbb3f5a60067b7741359044533b59b7b9e4b9f3",
+  "source": "cd9aaa6be7e37990644f9bd96370857661da6cd48e661a773e186747821f2efc"
+ },
+ "public/img/o23.webp": {
+  "sha256": "a0dae14be0d9b922fd8236f5169793bf1a1f4285c2d058a88a051ba3b7c30f69",
+  "source": "dd56c426d5ed96fd389ce0b062070d168c8e4d295633330805e70301ecef826d"
+ },
+ "public/img/o21.webp": {
+  "sha256": "b3ea3120945ee76075f2d07fed98555054a79834b0d653089888b66bf56d97d6",
+  "source": "9dafb6100e1935dc39499cb92bf9da3f233f3fcb44aca925e1f4bccd40ebbaa3"
+ },
+ "public/img/d-attente.webp": {
+  "sha256": "fdf4829fd3cd3f3b2c702fbc59c067d808856c1369d24ce3b337b3c5780419d7",
+  "source": "8d337c35bebab55908972b87d2a90904f8cef3da94ebd658fd4375e66f63f793"
+ },
+ "public/img/d-calin.webp": {
+  "sha256": "d891625f484691360644e476a8e67db1cab8c71ff6b6584a8f4d7a2ed9f9313a",
+  "source": "868f9731ea24220b8baa9097c04be68817a3d823d279a8726af4db39b1ce8b52"
+ },
+ "public/img/o24.webp": {
+  "sha256": "7143bb0a5e57d4c7b8d45c12613b16b8191691a20879e3f58bb87befb1e5de10",
+  "source": "bdc8f092ff6e7d9f6342cc58a47d9bb71b0453f26dd912bbd980f792bd870448"
+ },
+ "public/img/d-entree.webp": {
+  "sha256": "ddeff6cca0360266970d0a90b67388ee873f9f2c9bd76ab84d58f512633f398d",
+  "source": "0564130c559df02d4f2f2bc880ba8d3295f58b06f526385bda7c471ccb1c83a5"
+ },
+ "public/img/d-palier.webp": {
+  "sha256": "768a12845ed3d75146d78c23e0b8b8f3c96c7863862e1f088abc63a9d855a94d",
+  "source": "fc547c7376ef77c836dd1784fbc763b30879760cc6b1359a39e61def6ab8073a"
  }
 }

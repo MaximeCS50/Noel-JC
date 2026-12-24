@@ -1,0 +1,3 @@
+// Le frisbee orange de Rocky : il attend près de la porte, puis il vole au parc.
+import { toile } from '../moteur/outils3d.js';
+export const frisbee = () => toile(256, 128, (c) => { c.translate(128, 62); const el = (rx, ry, y, f) => { c.fillStyle = f; c.beginPath(); c.ellipse(0, y, rx, ry, 0, 0, 7); c.fill(); }; el(120, 46, 9, '#a83a08'); const g = c.createLinearGradient(-100, -40, 90, 40); g.addColorStop(0, '#ffb04a'); g.addColorStop(0.5, '#ff7a1c'); g.addColorStop(1, '#ea5608'); el(120, 46, 0, g); el(92, 33, -3, '#d9500a'); el(90, 31, -1, '#ff8a2c'); el(48, 16, -2, '#ffb566'); el(44, 14, -1, '#ff9438'); c.strokeStyle = 'rgba(255,255,255,.75)'; c.lineWidth = 5; c.beginPath(); c.ellipse(0, 0, 110, 40, 0, 3.6, 4.7); c.stroke(); });
