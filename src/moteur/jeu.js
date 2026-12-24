@@ -12,7 +12,7 @@ export function creeJ(params = {}) {
   J.chaque = (f) => { taches.add(f); return () => taches.delete(f); };
   J.quand = (f) => new Promise((o) => { const x = J.chaque(() => { const r = f(); if (r) { x(); o(r); } }); });
   J.attends = (s) => { let r = s; return new Promise((o) => { const x = J.chaque((dt) => { r -= dt; if (r <= 0) { x(); o(); } }); }); };
-  J.anime = (d, f, c = F.doux) => { let t = 0; f(0); return new Promise((o) => { const x = J.chaque((dt) => { t += dt; const k = Math.min(1, t / d); f(c(k), k); if (k >= 1) { x(); o(); } }); }); };
+  J.anime = (d, f, c = F.doux) => { let t = 0; f(0, 0); return new Promise((o) => { const x = J.chaque((dt) => { t += dt; const k = Math.min(1, t / d); f(c(k), k); if (k >= 1) { x(); o(); } }); }); };
   J.sur = (type, f) => surDoigt((t, e) => { if (J.vivante && t === type) f(e); });
   J.touche = () => new Promise((o) => { const x = J.sur('bas', (e) => { x(); o(e); }); });
   J.fig = async (n, haut, x = 0, z = 0, o = {}) => { const f = await figurine(n, haut, o); f.position.set(x, o.y ?? J.sol(x, z), z); (o.parent || S).add(f.G); figs.push(f); f.cle = f; if (J.vivante) f.tick(0.016, 0, K); return f; };
