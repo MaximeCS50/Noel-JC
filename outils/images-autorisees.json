@@ -27,17 +27,9 @@
   "sha256": "5a0ab8a66164aa685ccd54cf6c09e5a6bf1380382ef0809c56eb0bb6f1ffc68c",
   "source": "20e3f32754a83285128d43c2e78a734d9ea1d598a1abf8163eb42feffc0a468d"
  },
- "public/img/d-sapin2.webp": {
-  "sha256": "64602a2c7d5588c803d6860ba2c608d6f19bf64d0679045266c2f83e4e59d17c",
-  "source": "9000af98b0727ccec8461ca2f2264122016375218b2af33bfd3d010733a35cbc"
- },
  "public/img/d-seine.webp": {
   "sha256": "01ae12c0650742f0e3a59ed7538366245faf264cbc318444661513eef4ef9f19",
   "source": "584136a0330460494cf2f3f1b46959c2c6a2ea4f8664391a15c9ffcd577bac66"
- },
- "public/img/d-carreaux.webp": {
-  "sha256": "b8ed1f758a38bc8612058396b2e24ea323392b0517b47127975234221f09085a",
-  "source": "633f5d6ae02ca2f5be4bcb8a21ad971ddfc6b7a3fc830ed957cecbcdc46bedf7"
  },
  "public/img/p8.webp": {
   "sha256": "4d863a2060ac41db75bd5a54e13d33831f5d9532fce96aba006386650271438c",
@@ -74,10 +66,6 @@
  "public/img/d-immeuble.webp": {
   "sha256": "4fc24690569a3a87181ee68614b5826065f7c69db92b4a5684104d48755ebde9",
   "source": "2cf961084e631ee7f71ab0a32c3de182c6664b2c6d0526092bc43ef49f1ed8db"
- },
- "public/img/d-neige.webp": {
-  "sha256": "f8f3d030429aaccfaf54bea00b28fbd89d8ea8d00a1de49d12045517be05fa26",
-  "source": "a9df525d3e6b00e0fa8f7ab688a72de42c22fd48d96ddc0609957b5d53c6f2ea"
  },
  "public/img/d-hiver.webp": {
   "sha256": "22f34cb30665fbbc26cdc243a9bf57bcb3b8666852691c5564bcefd8ba65170e",
@@ -207,10 +195,6 @@
   "sha256": "a7a84c1a7a0858f9688ab4847ba5ffc3b486b0c0f1ed2de57507e68549b4e4ec",
   "source": "8e0c307343aff415f60c082a1403dd7d1d8228e5d7ef4288af76db89a9427217"
  },
- "public/img/d-minuit.webp": {
-  "sha256": "bd59d764dac02535bcc51b3f169fa4ee843a64fa392b70063a1ad2ea5ab6ff7d",
-  "source": "aa7256e823889a74ab7f6e9f3df83737ee58348a7e9ebb8c194e52c36e5c0d81"
- },
  "public/img/p12.webp": {
   "sha256": "a675bc79b174582f6559f17b80442d384c4661006405ac2527764ff51e54ff98",
   "source": "7a84c886daf4eb5e1211ce5107e5b8519bf53d252e59c80abce5d09d18766506"
@@ -259,8 +243,28 @@
   "sha256": "e11686f1e26d174a318ae61408ce2dc3e92a9860d64236555fa5a9e72aa0e6e5",
   "source": "c59c2907b55e99f105de20150893e7f349341d1dc9c32fbddb7a68e435d16ac5"
  },
- "public/img/d-piece.webp": {
-  "sha256": "e2ac29da8fe9f60ce25c3ce03d4ada37415760903d2dc16a09623943d1ba6b95",
-  "source": "84b3f65a0894cc6eadc9d0692b89c9b23467d3a54a772506de44509fbd50ba6e"
+ "public/img/o18.webp": {
+  "sha256": "6473538735f8460beb784dad12d64caba3604d003144e4354d1d8359da2695a0",
+  "source": "8057749d6fede930d9bc6a71dbd188f720304461c256fedd164ba7d66de7c4bf"
+ },
+ "public/img/d-offrande.webp": {
+  "sha256": "64021685258f1740c5006e797b1e28a36ba19b313950fb217e4f3236d4d35212",
+  "source": "3b5b2634d291d0a478bc3388c1a997aec2267f376f4f266458c3680bdbfce076"
+ },
+ "public/img/o19.webp": {
+  "sha256": "af2bd34bc095c58549a973488134ffd7a63220edf49e2c848bc0d63838202bd4",
+  "source": "5cbf455fe018306b2a5b0d6c209f5ac851dd25f74564a7a9e322d0dfa95a74dc"
+ },
+ "public/img/d-noel.webp": {
+  "sha256": "4788879f1b403dc230f51a5cc9e50f961f679d0626ef793945fffcd389cd7f43",
+  "source": "eab46f93163a119894ab8e8f0ab1b00d6d7022a6230cec5b165bfbd12f73c580"
+ },
+ "public/img/d-fenetre.webp": {
+  "sha256": "9d0bee0ad1214e99eacff890121a07bd247082bdb86c2b8575d3f5be0713bd0e",
+  "source": "234e483ac96f7be48267785e63fe05344394050a1726c376819d13031196dc03"
+ },
+ "public/img/o20.webp": {
+  "sha256": "f53427be2268b1116954e186178edccac78fcbdc1b0d0f1c5a38713f13fd4354",
+  "source": "7da8515fe8db596089485c67e1489699b74b38054fc071902e993911577195c4"
  }
 }
